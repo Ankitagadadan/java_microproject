@@ -1,0 +1,138 @@
+# Time Class with Arithmetic
+
+**Course:** OOP with Java (1BCS302)  
+**Problem Number:** 16  
+**Language:** Java
+
+## 1. Problem Statement
+
+Develop a Java program using a `Time` class to store hours and minutes. The program demonstrates constructors, the `this` keyword, object methods, and method overloading to add two `Time` objects or to add hour and minute values.
+
+## 2. Objectives
+
+- Create and use a `Time` class and its objects.
+- Initialize objects using default and parameterized constructors.
+- Use the `this` keyword to refer to the current object's data members.
+- Demonstrate method overloading using two `add()` methods.
+- Add hours and minutes and convert every 60 minutes into one hour.
+- Display the result using an object method.
+
+## 3. Concepts Used
+
+- **Class and Objects:** `Time` is the class; `t1`, `t2`, `t3`, `t4`, and `t5` are objects.
+- **Constructors:** The default constructor initializes the time to 0 hours and 0 minutes. The parameterized constructor accepts hours and minutes.
+- **`this` Keyword:** `this.hours` and `this.minutes` refer to the current object's instance variables.
+- **Method Overloading:** `add(Time t)` adds another `Time` object, while `add(int h, int m)` adds the given hours and minutes.
+- **Object Method:** `display()` prints the object's time.
+
+## 4. Class Design
+
+### Data Members
+
+| Data member | Type | Description |
+|---|---|---|
+| `hours` | `int` | Stores the hour value. |
+| `minutes` | `int` | Stores the minute value. |
+
+### Constructors and Methods
+
+| Member | Purpose |
+|---|---|
+| `Time()` | Initializes hours and minutes to zero. |
+| `Time(int hours, int minutes)` | Initializes the object with the supplied values. |
+| `display()` | Displays hours and minutes. |
+| `add(Time t)` | Adds the current object and another `Time` object. |
+| `add(int h, int m)` | Adds the supplied hour and minute values. |
+
+### Class Diagram
+
+```text
+              +-------------------------------+
+              |             Time              |
+              +-------------------------------+
+              | hours   : int                 |
+              | minutes : int                 |
+              +-------------------------------+
+              | Time()                        |
+              | Time(int hours, int minutes)  |
+              | display() : void              |
+              | add(Time t) : Time            |
+              | add(int h, int m) : Time      |
+              +-------------------------------+
+```
+
+## 5. Working / Algorithm
+
+1. Define the `Time` class with `hours` and `minutes` data members.
+2. Define a default constructor and a parameterized constructor.
+3. Define `display()` to print the time.
+4. Define `add(Time t)` to add the hours and minutes of two objects.
+5. Carry extra minutes into hours using `h = h + m / 60` and keep the remaining minutes using `m = m % 60`.
+6. Define the overloaded `add(int h, int m)` method to add numeric hour and minute values.
+7. In `main()`, create objects and call both overloaded methods.
+8. Display the results.
+
+## 6. Project Structure
+
+```text
+oopj-microproject-07/
+|-- README.md
+|-- README.docx (Word copy of README)
+|-- src/
+|   |-- Main.java
+|-- output/
+|   |-- console-output.txt
+|-- report/
+|   |-- Time_Class_with_Arithmetic_Report.docx
+|   |-- Time_Class_with_Arithmetic_Report.pdf
+|   |-- assignment_reference.webp
+|-- .gitignore
+```
+
+## 7. How to Compile and Run
+
+Make sure Java JDK is installed. Open a terminal in the project root and run:
+
+```bash
+javac src/Main.java
+java -cp src Main
+```
+
+The program does not require keyboard input. It uses sample values declared in `main()`.
+
+## 8. Sample Output
+
+```text
+First Time:
+2 Hours 45 Minutes
+
+Second Time:
+3 Hours 30 Minutes
+
+Addition of Two Objects:
+6 Hours 15 Minutes
+
+Addition of Hours and Minutes:
+4 Hours 25 Minutes
+
+Default Constructor:
+0 Hours 0 Minutes
+```
+
+## 9. Result
+
+The program successfully demonstrates default and parameterized constructors, the `this` keyword, object creation, and method overloading for time addition. Minutes are normalized so that 60 minutes are converted into one hour.
+
+## 10. Student Details
+
+- **Student Name:** ANKITA BHIMAPPA GADADAN
+- **USN:** 2BL25CS018
+- **Department:** Computer Science and Engineering
+- **Institution:** BLDEACET
+- **Academic Year:** 2026–27
+- **Course:** OOP with Java (1BCS302)
+- **Problem Number:** 16
+
+## 11. Reference
+
+Course problem statement and OOP with Java laboratory/class notes.
